@@ -24,13 +24,15 @@ TEST RESULTS
 
 15 sample files were used.
 
-The first successful run copied all 15 files into their correct folders.
-
-A later run detected that the files had already been copied and skipped them instead of creating duplicates.
+The automation log records a successful run that copied all 15 files, followed by runs that detected identical copies and skipped them instead of creating duplicates.
 
 The filename collision test also worked correctly. Files with matching cleaned names were given different filenames to prevent overwriting.
 
-Both runs were recorded in the automation log.
+NOTE ABOUT THE SAMPLE FILES
+
+The CSV example contains messy rows and is preserved as-is. This script organizes files and cleans filenames; it does not clean the contents of CSV rows.
+
+The non-CSV sample files are small placeholder test files with different file extensions. They are used to test file categorization and are not actual PDF, image, Office document or ZIP files.
 
 CONCLUSION
 
