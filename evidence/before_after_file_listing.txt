@@ -1,0 +1,33 @@
+BEFORE AUTOMATION - ORIGINAL FILES
+archive - Copy.zip
+backup_data.xlsx
+company_logo.png
+customer_list (2).csv
+data - Copy.csv
+Holiday Photo (2).jpg
+img_001.PNG
+Invoice - Copy.pdf
+Meeting Notes.txt
+presentation FINAL.pptx
+Project Proposal.docx
+Report FINAL (2).pdf
+Resume FINAL.docx
+sales_report.csv
+Screenshot FINAL.PNG
+
+AFTER AUTOMATION - ORGANIZED FILES
+organized\Data\backup_data.xlsx
+organized\Data\customer_list.csv
+organized\Data\data.csv
+organized\Data\sales_report.csv
+organized\Documents\invoice.pdf
+organized\Documents\meeting-notes.txt
+organized\Documents\presentation.pptx
+organized\Documents\project-proposal.docx
+organized\Documents\report.pdf
+organized\Documents\resume.docx
+organized\Images\company_logo.png
+organized\Images\holiday-photo.jpg
+organized\Images\img_001.png
+organized\Images\screenshot.png
+organized\Other\archive.zip
