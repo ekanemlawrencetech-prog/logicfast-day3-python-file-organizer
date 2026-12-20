@@ -1,0 +1,56 @@
+Run started: 2026-12-20 01:10:05
+----------------------------------------
+archive - Copy.zip -> organized\Other\archive.zip [SKIPPED - identical copy already exists]
+backup_data.xlsx -> organized\Data\backup_data.xlsx [SKIPPED - identical copy already exists]
+company_logo.png -> organized\Images\company_logo.png [SKIPPED - identical copy already exists]
+customer_list (2).csv -> organized\Data\customer_list.csv [SKIPPED - identical copy already exists]
+data - Copy.csv -> organized\Data\data.csv [SKIPPED - identical copy already exists]
+Holiday Photo (2).jpg -> organized\Images\holiday-photo.jpg [SKIPPED - identical copy already exists]
+img_001.PNG -> organized\Images\img_001.png [SKIPPED - identical copy already exists]
+Invoice - Copy.pdf -> organized\Documents\invoice.pdf [SKIPPED - identical copy already exists]
+Meeting Notes.txt -> organized\Documents\meeting-notes.txt [SKIPPED - identical copy already exists]
+presentation FINAL.pptx -> organized\Documents\presentation.pptx [SKIPPED - identical copy already exists]
+Project Proposal.docx -> organized\Documents\project-proposal.docx [SKIPPED - identical copy already exists]
+Report FINAL (2).pdf -> organized\Documents\report.pdf [SKIPPED - identical copy already exists]
+Resume FINAL.docx -> organized\Documents\resume.docx [SKIPPED - identical copy already exists]
+sales_report.csv -> organized\Data\sales_report.csv [SKIPPED - identical copy already exists]
+Screenshot FINAL.PNG -> organized\Images\screenshot.png [SKIPPED - identical copy already exists]
+Run completed successfully.
+
+Run started: 2026-12-20 01:12:23
+----------------------------------------
+archive - Copy.zip -> organized\Other\archive.zip [COPIED]
+backup_data.xlsx -> organized\Data\backup_data.xlsx [COPIED]
+company_logo.png -> organized\Images\company_logo.png [COPIED]
+customer_list (2).csv -> organized\Data\customer_list.csv [COPIED]
+data - Copy.csv -> organized\Data\data.csv [COPIED]
+Holiday Photo (2).jpg -> organized\Images\holiday-photo.jpg [COPIED]
+img_001.PNG -> organized\Images\img_001.png [COPIED]
+Invoice - Copy.pdf -> organized\Documents\invoice.pdf [COPIED]
+Meeting Notes.txt -> organized\Documents\meeting-notes.txt [COPIED]
+presentation FINAL.pptx -> organized\Documents\presentation.pptx [COPIED]
+Project Proposal.docx -> organized\Documents\project-proposal.docx [COPIED]
+Report FINAL (2).pdf -> organized\Documents\report.pdf [COPIED]
+Resume FINAL.docx -> organized\Documents\resume.docx [COPIED]
+sales_report.csv -> organized\Data\sales_report.csv [COPIED]
+Screenshot FINAL.PNG -> organized\Images\screenshot.png [COPIED]
+Run completed successfully.
+
+Run started: 2026-12-20 01:13:05
+----------------------------------------
+archive - Copy.zip -> organized\Other\archive.zip [SKIPPED - identical copy already exists]
+backup_data.xlsx -> organized\Data\backup_data.xlsx [SKIPPED - identical copy already exists]
+company_logo.png -> organized\Images\company_logo.png [SKIPPED - identical copy already exists]
+customer_list (2).csv -> organized\Data\customer_list.csv [SKIPPED - identical copy already exists]
+data - Copy.csv -> organized\Data\data.csv [SKIPPED - identical copy already exists]
+Holiday Photo (2).jpg -> organized\Images\holiday-photo.jpg [SKIPPED - identical copy already exists]
+img_001.PNG -> organized\Images\img_001.png [SKIPPED - identical copy already exists]
+Invoice - Copy.pdf -> organized\Documents\invoice.pdf [SKIPPED - identical copy already exists]
+Meeting Notes.txt -> organized\Documents\meeting-notes.txt [SKIPPED - identical copy already exists]
+presentation FINAL.pptx -> organized\Documents\presentation.pptx [SKIPPED - identical copy already exists]
+Project Proposal.docx -> organized\Documents\project-proposal.docx [SKIPPED - identical copy already exists]
+Report FINAL (2).pdf -> organized\Documents\report.pdf [SKIPPED - identical copy already exists]
+Resume FINAL.docx -> organized\Documents\resume.docx [SKIPPED - identical copy already exists]
+sales_report.csv -> organized\Data\sales_report.csv [SKIPPED - identical copy already exists]
+Screenshot FINAL.PNG -> organized\Images\screenshot.png [SKIPPED - identical copy already exists]
+Run completed successfully.
